@@ -1,0 +1,13 @@
+Library Versions
+----------------------------------------
+Python      : 3.14.0
+Pandas      : 2.3.3
+NumPy       : 2.3.5
+Matplotlib  : 3.10.7
+Seaborn     : 0.13.2
+
+Standard Library Modules
+----------------------------------------
+os          : Built-in (Python 3.14.0)
+pathlib     : Built-in (Python 3.14.0)
+warnings    : Built-in (Python 3.14.0)
